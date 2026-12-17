@@ -1,16 +1,20 @@
-## Hi there 👋
+# Felipe Sousa
 
-<!--
-**felipesousa7/felipesousa7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Full Stack | C# .NET · React · Node.js**
 
-Here are some ideas to get you started:
+I have 5+ years of experience building and modernising web and mobile applications. Based in Brazil, working remotely.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I've worked on
+- **Legacy modernisation:** refactoring C#/ASP.NET services and heavy Oracle PL/SQL queries in healthcare systems
+- **Facial recognition:** native Kotlin and Swift SDKs running on-device, with liveness detection
+- **Web performance:** Core Web Vitals improvements in Next.js (CLS, LCP and bundle size)
+- **Cloud delivery:** Docker, AWS ECS and CI/CD with GitHub Actions
+
+### Selected projects
+- [hire-signal](https://github.com/felipesousa7/hire-signal): job and resume matching with .NET 8, Python, Next.js, hybrid search and LLMs
+- [ecommerce-order-system](https://github.com/felipesousa7/ecommerce-order-system): full-stack order system with .NET 8, React, PostgreSQL and JWT
+
+### Core stack
+C# · .NET · React · TypeScript · Node.js · PostgreSQL · Oracle · Docker · AWS
+
+[LinkedIn](https://www.linkedin.com/in/felipe-sousa-dev/)
